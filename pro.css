@@ -1,0 +1,39 @@
+#red
+{
+background-color: red;
+border-radius: 2px;
+border: solid;
+width: 30px;
+height: 30px;
+display: inline-flex;
+}
+
+#yellow
+{
+background-color: yellow;
+border-radius: 2px;
+border: solid;
+width: 30px;
+height: 30px;
+display: inline-flex;
+}
+
+#blue
+{
+background-color: blue;
+border-radius: 2px;
+border: solid;
+width: 30px;
+height: 30px;
+display: inline-flex;
+}
+
+#green
+{
+background-color: green;
+border-radius: 2px;
+border: solid;
+width: 30px;
+height: 30px;
+display: inline-flex;
+}
